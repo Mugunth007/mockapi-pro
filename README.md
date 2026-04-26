@@ -6,7 +6,7 @@ MockAPI Pro is a free, beautifully designed fake REST API generator for modern d
 
 ## 🌐 Live Demo
 The API is currently live and deployed via Vercel Serverless Functions:
-**[https://api-backend-iota-two.vercel.app](https://api-backend-iota-two.vercel.app)**
+**[https://mockapi-test.vercel.app/](https://mockapi-test.vercel.app/)**
 
 ## 🚀 Features
 - **Accentricity UI**: Features an incredible, dark-themed, glassmorphic standalone landing page with an interactive API playground.
