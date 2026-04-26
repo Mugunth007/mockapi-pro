@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MockAPI Pro - Free Fake REST API</title>
+  
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient glowing blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <nav class="navbar">
+    <div class="nav-content">
+      <div class="logo">
+        <span class="logo-icon">▲</span> MockAPI<span class="logo-accent">Pro</span>
+      </div>
+      <div class="nav-links">
+        <a href="#guide">Guide</a>
+        <a href="#endpoints">Endpoints</a>
+        <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="hero-badge">v1.0.0 Now Live</div>
+      <h1 class="hero-title">Free Fake REST API for<br/><span class="text-gradient">Modern Developers</span></h1>
+      <p class="hero-subtitle">Stop writing mock data by hand. Get 50+ beautifully structured endpoints instantly. Powered by MongoDB Atlas.</p>
+      
+      <div class="hero-cta">
+        <a href="#endpoints" class="btn btn-primary">View Endpoints</a>
+        <a href="#guide" class="btn btn-secondary">Read Guide</a>
+      </div>
+    </header>
+
+    <section id="demo" class="demo-section">
+      <div class="glass-panel code-demo">
+        <div class="code-header">
+          <div class="mac-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="code-title">fetch-example.js</div>
+        </div>
+        <pre><code class="language-javascript">
+<span class="keyword">fetch</span>(<span class="string">'https://your-api.com/api/users/1'</span>)
+  .<span class="function">then</span>(response => response.<span class="function">json</span>())
+  .<span class="function">then</span>(json => <span class="keyword">console</span>.<span class="function">log</span>(json));
+        </code></pre>
+        <div class="run-button-container">
+          <button id="runScriptBtn" class="btn btn-small btn-primary">Run Script</button>
+        </div>
+        <div id="demoOutput" class="demo-output hidden"></div>
+      </div>
+    </section>
+
+    <section id="endpoints" class="resources-section">
+      <h2 class="section-title">Resources</h2>
+      <p class="section-desc">MockAPI Pro comes with 10 core resources, each supporting full CRUD operations (GET, POST, PUT, DELETE).</p>
+      
+      <div class="resource-grid">
+        <a href="/api/users" target="_blank" class="glass-card resource-card">
+          <h3>/api/users</h3>
+          <p>100+ generated users</p>
+        </a>
+        <a href="/api/posts" target="_blank" class="glass-card resource-card">
+          <h3>/api/posts</h3>
+          <p>500+ generated posts</p>
+        </a>
+        <a href="/api/comments" target="_blank" class="glass-card resource-card">
+          <h3>/api/comments</h3>
+          <p>1500+ generated comments</p>
+        </a>
+        <a href="/api/products" target="_blank" class="glass-card resource-card">
+          <h3>/api/products</h3>
+          <p>200+ generated products</p>
+        </a>
+        <a href="/api/categories" target="_blank" class="glass-card resource-card">
+          <h3>/api/categories</h3>
+          <p>50+ generated categories</p>
+        </a>
+        <a href="/api/orders" target="_blank" class="glass-card resource-card">
+          <h3>/api/orders</h3>
+          <p>Dynamic eCommerce orders</p>
+        </a>
+        <a href="/api/todos" target="_blank" class="glass-card resource-card">
+          <h3>/api/todos</h3>
+          <p>500+ user tasks</p>
+        </a>
+        <a href="/api/albums" target="_blank" class="glass-card resource-card">
+          <h3>/api/albums</h3>
+          <p>200+ photo albums</p>
+        </a>
+        <a href="/api/photos" target="_blank" class="glass-card resource-card">
+          <h3>/api/photos</h3>
+          <p>1000+ photo records</p>
+        </a>
+        <a href="/api/companies" target="_blank" class="glass-card resource-card">
+          <h3>/api/companies</h3>
+          <p>150+ business profiles</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="guide" class="routes-section">
+      <h2 class="section-title">Routes</h2>
+      <p class="section-desc">All API routes follow RESTful conventions. Here is how they work for a typical resource like <code class="inline-code">/posts</code>.</p>
+      
+      <div class="glass-panel table-panel">
+        <table class="routes-table">
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Endpoint</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge get">GET</span></td>
+              <td>/api/posts</td>
+              <td>Get all posts</td>
+            </tr>
+            <tr>
+              <td><span class="badge get">GET</span></td>
+              <td>/api/posts/1</td>
+              <td>Get a single post</td>
+            </tr>
+            <tr>
+              <td><span class="badge post">POST</span></td>
+              <td>/api/posts</td>
+              <td>Create a post</td>
+            </tr>
+            <tr>
+              <td><span class="badge put">PUT</span></td>
+              <td>/api/posts/1</td>
+              <td>Update a post</td>
+            </tr>
+            <tr>
+              <td><span class="badge delete">DELETE</span></td>
+              <td>/api/posts/1</td>
+              <td>Delete a post</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with Node.js, Express, and MongoDB Atlas.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
